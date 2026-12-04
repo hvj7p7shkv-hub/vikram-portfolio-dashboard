@@ -1,8 +1,9 @@
 Display Name,Yahoo Ticker,Coordination Priority,Portfolio Bucket,Theme,Weight %,Day Change %,Day P&L,Current Value,Suggested Discussion
-Neuland Laboratories,NEULANDLAB.NS,High,Anchor exposure,Pharma,19.09235686321332,0.6505576208178487,5600.0,866400.0,Large exposure; confirm that the thesis and risk limit are still appropriate.
-Magadh Sugar & Energy,MAGADSUGAR.NS,High,Positive momentum,Sugar / Energy,1.5184054598742498,5.8434532296463,3804.1026611328125,68904.35266113281,Strong daily move; watch whether it follows through or simply retraces.
-Laurus Labs,LAURUSLABS.NS,Medium,Core exposure,Pharma,8.472563742995913,-0.31889054535628736,-1229.99267578125,384479.99267578125,Meaningful exposure; keep the thesis and technical structure under review.
-BSE,BSE.NS,Medium,Core exposure,Market Infrastructure,8.04596059839496,-0.5320500856401678,-1953.017578125,365120.9912109375,Meaningful exposure; keep the thesis and technical structure under review.
-PTC Industries,PTCIL.NS,Medium,Core exposure,Industrials,6.074339992318503,4.156433024749662,11000.0,275650.0,Strong daily move; watch whether it follows through or simply retraces.
-Aster DM Quality Care,ASTERDM.NS,Medium,Monitor,Healthcare,3.04572003143276,3.7004474207835036,4931.993408203125,138212.99560546875,No urgent action; monitor with the rest of the portfolio.
-Aditya Birla Lifestyle Brands,ABLBL.NS,Medium,Monitor,Consumption / Apparel,0.5070580724180098,-2.960531300835889,-702.0011901855469,23009.999084472656,No urgent action; monitor with the rest of the portfolio.
+Neuland Laboratories,NEULANDLAB.NS,High,Anchor exposure,Pharma,19.159595601009958,0.5985267034990693,5200.0,874000.0,Large exposure; confirm that the thesis and risk limit are still appropriate.
+Laurus Labs,LAURUSLABS.NS,Medium,Core exposure,Pharma,8.523170217016785,1.527614571092828,5850.0,388800.0,Meaningful exposure; keep the thesis and technical structure under review.
+BSE,BSE.NS,Medium,Core exposure,Market Infrastructure,8.131340949090774,1.0493748752689713,3851.982421875,370925.9912109375,Meaningful exposure; keep the thesis and technical structure under review.
+PTC Industries,PTCIL.NS,Medium,Core exposure,Industrials,6.055879044369566,0.8027732165663215,2200.0,276250.0,Meaningful exposure; keep the thesis and technical structure under review.
+Viyash Scientific,VIYASH.NS,Medium,Core exposure,Pharma,5.057343989339304,2.328676012892239,5250.0,230699.9969482422,Meaningful exposure; keep the thesis and technical structure under review.
+Magadh Sugar & Energy,MAGADSUGAR.NS,Medium,Positive momentum,Sugar / Energy,1.4985555520985452,4.62090443622587,3019.3013305664062,68359.35266113281,Strong daily move; watch whether it follows through or simply retraces.
+Tata Motors,TMCV.NS,Medium,Positive momentum,Auto,0.9504167550270122,4.988491337205669,2059.99755859375,43354.99877929688,Strong daily move; watch whether it follows through or simply retraces.
+Ganges Securities,GANGESSECU.NS,Medium,Event watch,Financials,0.21614194438831935,-3.7945680007657856,-388.8901062011719,9859.710159301756,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
