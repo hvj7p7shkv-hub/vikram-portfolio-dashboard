@@ -1,10 +1,6 @@
 Display Name,Yahoo Ticker,Coordination Priority,Portfolio Bucket,Theme,Weight %,Day Change %,Day P&L,Current Value,Suggested Discussion
-Neuland Laboratories,NEULANDLAB.NS,High,Anchor exposure,Pharma,19.028665362164627,-0.6433823529411797,-5600.0,864800.0,Large exposure; confirm that the thesis and risk limit are still appropriate.
-Laurus Labs,LAURUSLABS.NS,Medium,Core exposure,Pharma,8.962593800466822,-1.2545454545454526,-5175.0,407325.0,Meaningful exposure; keep the thesis and technical structure under review.
-BSE,BSE.NS,Medium,Core exposure,Market Infrastructure,8.14802257971366,1.6427865612648196,5985.0,370305.0,Meaningful exposure; keep the thesis and technical structure under review.
-PTC Industries,PTCIL.NS,Medium,Core exposure,Industrials,5.22034095417849,-4.392504533548259,-10900.0,237250.0,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
-Viyash Scientific,VIYASH.NS,Medium,Core exposure,Pharma,5.168852740415293,1.569528235027562,3630.004882812443,234910.00366210932,Meaningful exposure; keep the thesis and technical structure under review.
-Nippon Life India AMC,NAM-INDIA.NS,Medium,Monitor,Asset Management,2.216527010639398,2.6598701234076483,2609.9975585937614,100734.99755859376,No urgent action; monitor with the rest of the portfolio.
-Magadh Sugar & Energy,MAGADSUGAR.NS,Medium,Monitor,Sugar / Energy,1.4143284660064377,-2.569184269800706,-1694.9486694335938,64277.301330566406,No urgent action; monitor with the rest of the portfolio.
-Aditya Birla Lifestyle Brands,ABLBL.NS,Medium,Monitor,Consumption / Apparel,0.5127045804244218,-2.608152766212779,-624.0005493164062,23300.999450683594,No urgent action; monitor with the rest of the portfolio.
-Ganges Securities,GANGESSECU.NS,Medium,Event watch,Financials,0.2224426278447048,-3.3117019028349737,-346.2602920532214,10109.399734497072,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Neuland Laboratories,NEULANDLAB.NS,High,Anchor exposure,Pharma,18.916119529950823,-0.9481961147085993,-8200.0,856600.0,Large exposure; confirm that the thesis and risk limit are still appropriate.
+Laurus Labs,LAURUSLABS.NS,Medium,Core exposure,Pharma,9.076027465339468,0.9022279506536446,3675.0,411000.0,Meaningful exposure; keep the thesis and technical structure under review.
+BSE,BSE.NS,Medium,Core exposure,Market Infrastructure,8.027315678650973,-1.8349738728885678,-6795.0,363510.0,Meaningful exposure; keep the thesis and technical structure under review.
+PTC Industries,PTCIL.NS,Medium,Core exposure,Industrials,5.391513639081827,2.9083245521601686,6900.0,244150.0,Meaningful exposure; keep the thesis and technical structure under review.
+Viyash Scientific,VIYASH.NS,Medium,Core exposure,Pharma,5.105762460331828,-1.5750699802313028,-3699.9969482421307,231210.0067138672,Meaningful exposure; keep the thesis and technical structure under review.
