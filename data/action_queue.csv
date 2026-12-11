@@ -1,6 +1,7 @@
 Display Name,Yahoo Ticker,Coordination Priority,Portfolio Bucket,Theme,Weight %,Day Change %,Day P&L,Current Value,Suggested Discussion
-Neuland Laboratories,NEULANDLAB.NS,High,Anchor exposure,Pharma,18.916119529950823,-0.9481961147085993,-8200.0,856600.0,Large exposure; confirm that the thesis and risk limit are still appropriate.
-Laurus Labs,LAURUSLABS.NS,Medium,Core exposure,Pharma,9.076027465339468,0.9022279506536446,3675.0,411000.0,Meaningful exposure; keep the thesis and technical structure under review.
-BSE,BSE.NS,Medium,Core exposure,Market Infrastructure,8.027315678650973,-1.8349738728885678,-6795.0,363510.0,Meaningful exposure; keep the thesis and technical structure under review.
-PTC Industries,PTCIL.NS,Medium,Core exposure,Industrials,5.391513639081827,2.9083245521601686,6900.0,244150.0,Meaningful exposure; keep the thesis and technical structure under review.
-Viyash Scientific,VIYASH.NS,Medium,Core exposure,Pharma,5.105762460331828,-1.5750699802313028,-3699.9969482421307,231210.0067138672,Meaningful exposure; keep the thesis and technical structure under review.
+Neuland Laboratories,NEULANDLAB.NS,High,Anchor exposure,Pharma,19.21991973581121,2.6616857342983913,22800.0,879400.0,Large exposure; confirm that the thesis and risk limit are still appropriate.
+Laurus Labs,LAURUSLABS.NS,Medium,Core exposure,Pharma,8.930246991189971,-0.5839416058394109,-2400.0,408600.0,Meaningful exposure; keep the thesis and technical structure under review.
+BSE,BSE.NS,Medium,Core exposure,Market Infrastructure,8.035255277315205,1.1388957662787913,4140.0,367650.0,Meaningful exposure; keep the thesis and technical structure under review.
+PTC Industries,PTCIL.NS,Medium,Core exposure,Industrials,5.453002017381052,2.1912758550071576,5350.0,249500.0,Meaningful exposure; keep the thesis and technical structure under review.
+Viyash Scientific,VIYASH.NS,Medium,Core exposure,Pharma,5.106588729773947,1.0553121023160639,2439.9871826172157,233649.9938964844,Meaningful exposure; keep the thesis and technical structure under review.
+Tata Motors Passenger Vehicles,TMPV.NS,Medium,Monitor,Auto,0.582782747355581,3.3527108125908534,864.9993896484375,26664.999389648438,No urgent action; monitor with the rest of the portfolio.
