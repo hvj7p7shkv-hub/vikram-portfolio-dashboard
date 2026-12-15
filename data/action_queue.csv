@@ -1,12 +1,10 @@
 Display Name,Yahoo Ticker,Coordination Priority,Portfolio Bucket,Theme,Weight %,Day Change %,Day P&L,Current Value,Suggested Discussion
-Neuland Laboratories,NEULANDLAB.NS,High,Anchor exposure,Pharma,19.927643557086416,5.117125312713222,45000.0,924400.0,Large exposure; confirm that the thesis and risk limit are still appropriate.
-Laurus Labs,LAURUSLABS.NS,Medium,Core exposure,Pharma,8.973260093722653,1.8722466960352513,7650.0,416250.0,Meaningful exposure; keep the thesis and technical structure under review.
-BSE,BSE.NS,Medium,Core exposure,Market Infrastructure,7.991536935360781,0.8323133414932737,3060.0,370710.0,Meaningful exposure; keep the thesis and technical structure under review.
-PTC Industries,PTCIL.NS,Medium,Core exposure,Industrials,5.38503392531392,0.12024048096193063,300.0,249800.0,Meaningful exposure; keep the thesis and technical structure under review.
-Viyash Scientific,VIYASH.NS,Medium,Core exposure,Pharma,5.036451169996805,-0.008555109862640187,-19.98901367190342,233630.0048828125,Meaningful exposure; keep the thesis and technical structure under review.
-Aster DM Quality Care,ASTERDM.NS,Medium,Positive momentum,Healthcare,3.204181415088208,4.057716930547284,5796.002197265625,148635.0,Strong daily move; watch whether it follows through or simply retraces.
-Nippon Life India AMC,NAM-INDIA.NS,Medium,Positive momentum,Asset Management,2.287669230825469,4.551719327278314,4619.9951171875,106119.9951171875,Strong daily move; watch whether it follows through or simply retraces.
-Avadh Sugar & Energy,AVADHSUGAR.NS,Medium,Event watch,Sugar / Energy,1.4613252976564926,-4.508495835541904,-3200.5,67787.69909667969,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
-Inox Wind,INOXWIND.NS,Medium,Monitor,Renewables,1.002200965007639,-2.71771262850955,-1298.7589874267578,46489.92086791992,No urgent action; monitor with the rest of the portfolio.
-Tata Motors,TMCV.NS,Medium,Event watch,Auto,0.8903198603501395,-3.1425877317759587,-1339.9993896484375,41300.0,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
-Aditya Birla Lifestyle Brands,ABLBL.NS,Medium,Event watch,Consumption / Apparel,0.4799319807855086,-4.6389111083376955,-1083.0001831054688,22262.999725341797,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Neuland Laboratories,NEULANDLAB.NS,High,Anchor exposure,Pharma,20.019446111821285,0.7788836001730859,7200.0,931600.0,Large exposure; confirm that the thesis and risk limit are still appropriate.
+Laurus Labs,LAURUSLABS.NS,Medium,Core exposure,Pharma,9.110932444460529,1.855855855855859,7725.0,423975.0,Meaningful exposure; keep the thesis and technical structure under review.
+BSE,BSE.NS,Medium,Core exposure,Market Infrastructure,7.852195802124835,-1.4323865015780535,-5310.0,365400.0,Meaningful exposure; keep the thesis and technical structure under review.
+PTC Industries,PTCIL.NS,Medium,Core exposure,Industrials,5.345467175091826,-0.42033626901520904,-1050.0,248750.0,Meaningful exposure; keep the thesis and technical structure under review.
+Ingersoll-Rand India,INGERRAND.NS,Medium,Positive momentum,Industrials,3.55201173283946,4.382634983313549,6939.990234375,165291.9921875,Strong daily move; watch whether it follows through or simply retraces.
+Aster DM Quality Care,ASTERDM.NS,Medium,Monitor,Healthcare,3.311460411081317,3.675443607137452,5462.99560546875,154097.99560546875,No urgent action; monitor with the rest of the portfolio.
+Avadh Sugar & Energy,AVADHSUGAR.NS,Medium,Event watch,Sugar / Energy,1.3998612542094377,-3.902625454548847,-2645.5,65142.19909667969,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Magadh Sugar & Energy,MAGADSUGAR.NS,Medium,Monitor,Sugar / Energy,1.344266323254612,-2.6463062910835444,-1700.3973388671875,62555.10266113281,No urgent action; monitor with the rest of the portfolio.
+Ganges Securities,GANGESSECU.NS,Medium,Monitor,Financials,0.21348625186072256,-2.609806020122618,-266.2197875976575,9934.530212402342,No urgent action; monitor with the rest of the portfolio.
