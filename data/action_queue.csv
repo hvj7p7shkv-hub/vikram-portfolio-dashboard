@@ -1,9 +1,8 @@
 Display Name,Yahoo Ticker,Coordination Priority,Portfolio Bucket,Theme,Weight %,Day Change %,Day P&L,Current Value,Suggested Discussion
-Neuland Laboratories,NEULANDLAB.NS,High,Anchor exposure,Pharma,19.836237797477686,-1.889222842421645,-17600.0,914000.0,Large exposure; confirm that the thesis and risk limit are still appropriate.
-Laurus Labs,LAURUSLABS.NS,High,Core exposure,Pharma,8.66587500277116,-5.819918627277554,-24675.0,399300.0,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
-BSE,BSE.NS,Medium,Core exposure,Market Infrastructure,7.887183304550701,-0.5418719211822687,-1980.0,363420.0,Meaningful exposure; keep the thesis and technical structure under review.
-PTC Industries,PTCIL.NS,Medium,Core exposure,Industrials,5.483178861633192,1.567839195979892,3900.0,252650.0,Meaningful exposure; keep the thesis and technical structure under review.
-Ingersoll-Rand India,INGERRAND.NS,Medium,Monitor,Industrials,3.690668684247879,2.882174655409764,4764.00390625,170055.99609375,No urgent action; monitor with the rest of the portfolio.
-Ramco Industries,RAMCOIND.NS,Medium,Event watch,Building Materials,2.651840327748068,-3.053553251149077,-3848.6450805664062,122189.6049194336,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
-Avadh Sugar & Energy,AVADHSUGAR.NS,Medium,Event watch,Sugar / Energy,1.3616448317186158,-3.686244763945512,-2401.3009033203125,62740.898193359375,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
-Ganges Securities,GANGESSECU.NS,Medium,Monitor,Financials,0.22266741254636457,3.2752410752321603,325.37981414795047,10259.910026550293,No urgent action; monitor with the rest of the portfolio.
+Neuland Laboratories,NEULANDLAB.NS,High,Anchor exposure,Pharma,19.907520200214094,0.4376367614879584,4000.0,918000.0,Large exposure; confirm that the thesis and risk limit are still appropriate.
+Easy Trip Planners,EASEMYTRIP.NS,High,Positive momentum,Travel,0.20427978927141907,7.534247358289559,660.0000858306885,9420.000314712524,Strong daily move; watch whether it follows through or simply retraces.
+Laurus Labs,LAURUSLABS.NS,Medium,Core exposure,Pharma,8.929108325096028,3.1179564237415525,12450.0,411750.0,Meaningful exposure; keep the thesis and technical structure under review.
+BSE,BSE.NS,Medium,Core exposure,Market Infrastructure,7.715139936416304,-2.1050024764735054,-7650.0,355770.0,Meaningful exposure; keep the thesis and technical structure under review.
+PTC Industries,PTCIL.NS,Medium,Core exposure,Industrials,5.524445284318671,0.8311893924401348,2100.0,254750.0,Meaningful exposure; keep the thesis and technical structure under review.
+Pearl Global Industries,PGIL.NS,Medium,Positive momentum,Textiles / Apparel,4.990585593466485,4.315268301366637,9520.0,230132.0068359375,Strong daily move; watch whether it follows through or simply retraces.
+Ganges Securities,GANGESSECU.NS,Medium,Event watch,Financials,0.21394729350111616,-3.8412607204055593,-394.1098937988281,9865.800132751465,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
