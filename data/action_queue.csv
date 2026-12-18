@@ -1,8 +1,7 @@
 Display Name,Yahoo Ticker,Coordination Priority,Portfolio Bucket,Theme,Weight %,Day Change %,Day P&L,Current Value,Suggested Discussion
-Neuland Laboratories,NEULANDLAB.NS,High,Anchor exposure,Pharma,19.90734448038225,0.4376367614879584,4000.0,918000.0,Large exposure; confirm that the thesis and risk limit are still appropriate.
-Easy Trip Planners,EASEMYTRIP.NS,High,Positive momentum,Travel,0.20427798613321504,7.534247358289559,660.0000858306885,9420.000314712524,Strong daily move; watch whether it follows through or simply retraces.
-Laurus Labs,LAURUSLABS.NS,Medium,Core exposure,Pharma,8.929029509583215,3.1179564237415525,12450.0,411750.0,Meaningful exposure; keep the thesis and technical structure under review.
-BSE,BSE.NS,Medium,Core exposure,Market Infrastructure,7.715071836367748,-2.1050024764735054,-7650.0,355770.0,Meaningful exposure; keep the thesis and technical structure under review.
-PTC Industries,PTCIL.NS,Medium,Core exposure,Industrials,5.524396521108255,0.8311893924401348,2100.0,254750.0,Meaningful exposure; keep the thesis and technical structure under review.
-Pearl Global Industries,PGIL.NS,Medium,Positive momentum,Textiles / Apparel,4.990541542532342,4.315268301366637,9520.0,230132.0068359375,Strong daily move; watch whether it follows through or simply retraces.
-Ganges Securities,GANGESSECU.NS,Medium,Event watch,Financials,0.2139454050297215,-3.8412607204055593,-394.1098937988281,9865.800132751465,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Neuland Laboratories,NEULANDLAB.NS,High,Anchor exposure,Pharma,19.723410228602464,0.43572984749455923,4000.0,922000.0,Large exposure; confirm that the thesis and risk limit are still appropriate.
+BSE,BSE.NS,High,Core exposure,Market Infrastructure,8.315278514056468,9.258790791803694,32940.0,388710.0,Strong daily move; watch whether it follows through or simply retraces.
+Laurus Labs,LAURUSLABS.NS,Medium,Core exposure,Pharma,8.77798746434043,-0.3424372438524559,-1409.9853515625,410340.0146484375,Meaningful exposure; keep the thesis and technical structure under review.
+PTC Industries,PTCIL.NS,Medium,Core exposure,Industrials,5.706312015704672,4.710500490677139,12000.0,266750.0,Strong daily move; watch whether it follows through or simply retraces.
+Pearl Global Industries,PGIL.NS,Medium,Core exposure,Textiles / Apparel,5.089795006172867,3.388487012856811,7797.9931640625,237930.0,Meaningful exposure; keep the thesis and technical structure under review.
+Aster DM Quality Care,ASTERDM.NS,Medium,Monitor,Healthcare,3.440087996048983,3.8354252747113904,5940.0,160812.00439453125,No urgent action; monitor with the rest of the portfolio.
