@@ -1,6 +1,10 @@
 Display Name,Yahoo Ticker,Coordination Priority,Portfolio Bucket,Theme,Weight %,Day Change %,Day P&L,Current Value,Suggested Discussion
-Neuland Laboratories,NEULANDLAB.NS,High,Anchor exposure,Pharma,19.761007688673953,0.41394335511981684,3800.0,921800.0,Large exposure; confirm that the thesis and risk limit are still appropriate.
-BSE,BSE.NS,High,Core exposure,Market Infrastructure,8.329271360414864,9.210728501296494,32769.0087890625,388539.0087890625,Strong daily move; watch whether it follows through or simply retraces.
-Laurus Labs,LAURUSLABS.NS,Medium,Core exposure,Pharma,8.74549983391087,-0.9216775529371612,-3795.00732421875,407954.99267578125,Meaningful exposure; keep the thesis and technical structure under review.
-PTC Industries,PTCIL.NS,Medium,Core exposure,Industrials,5.695920745151518,4.298331697742874,10950.0,265700.0,Strong daily move; watch whether it follows through or simply retraces.
-Pearl Global Industries,PGIL.NS,Medium,Core exposure,Textiles / Apparel,5.094601298777788,3.266817713636039,7517.9931640625,237650.0,Meaningful exposure; keep the thesis and technical structure under review.
+Neuland Laboratories,NEULANDLAB.NS,High,Anchor exposure,Pharma,19.784123015180143,-0.8244738555001074,-7600.0,914200.0,Large exposure; confirm that the thesis and risk limit are still appropriate.
+Laurus Labs,LAURUSLABS.NS,Medium,Core exposure,Pharma,8.734056549445464,-1.0699655858392165,-4364.97802734375,403590.0146484375,Meaningful exposure; keep the thesis and technical structure under review.
+BSE,BSE.NS,Medium,Core exposure,Market Infrastructure,8.351661292953752,-0.6740658543462619,-2619.0087890625,385920.0,Meaningful exposure; keep the thesis and technical structure under review.
+PTC Industries,PTCIL.NS,Medium,Core exposure,Industrials,5.6948063568635465,-0.959729017689126,-2550.0,263150.0,Meaningful exposure; keep the thesis and technical structure under review.
+Pearl Global Industries,PGIL.NS,Medium,Core exposure,Textiles / Apparel,5.334744987925088,3.7290161312591996,8862.0068359375,246512.0068359375,Meaningful exposure; keep the thesis and technical structure under review.
+Viyash Scientific,VIYASH.NS,Medium,Event watch,Pharma,4.7610009443662555,-3.062347231415563,-6949.9969482421875,220000.0,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Aster DM Quality Care,ASTERDM.NS,Medium,Monitor,Healthcare,3.3287836081831337,-2.892046841708096,-4581.002197265625,153818.99780273438,No urgent action; monitor with the rest of the portfolio.
+Tata Motors,TMCV.NS,Medium,Event watch,Auto,0.8934451222456603,-3.07547968730858,-1310.0006103515682,41285.00061035156,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Ganges Securities,GANGESSECU.NS,Medium,Event watch,Financials,0.2031685806942845,-3.6431773189452676,-354.95949554443234,9388.170318603516,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
