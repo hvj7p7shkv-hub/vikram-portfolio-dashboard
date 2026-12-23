@@ -1,10 +1,9 @@
 Display Name,Yahoo Ticker,Coordination Priority,Portfolio Bucket,Theme,Weight %,Day Change %,Day P&L,Current Value,Suggested Discussion
-Neuland Laboratories,NEULANDLAB.NS,High,Anchor exposure,Pharma,19.640314939048285,-0.5688033253117508,-5200.0,909000.0,Large exposure; confirm that the thesis and risk limit are still appropriate.
-Laurus Labs,LAURUSLABS.NS,High,Core exposure,Pharma,9.269191538890773,6.295989600658691,25409.9853515625,429000.0,Strong daily move; watch whether it follows through or simply retraces.
-BSE,BSE.NS,Medium,Core exposure,Market Infrastructure,8.334299393986885,-0.04897615802821331,-189.0087890625,385730.9912109375,Meaningful exposure; keep the thesis and technical structure under review.
-PTC Industries,PTCIL.NS,Medium,Core exposure,Industrials,5.885612529589387,3.515105453163603,9250.0,272400.0,Meaningful exposure; keep the thesis and technical structure under review.
-Pearl Global Industries,PGIL.NS,Medium,Core exposure,Textiles / Apparel,5.091832820050564,-4.401408328650325,-10850.0,235662.0068359375,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
-OneSource Specialty Pharma,ONESOURCE.NS,Medium,Monitor,Pharma,2.8423360068556676,-2.728484453410873,-3690.00244140625,131550.0,No urgent action; monitor with the rest of the portfolio.
-Nippon Life India AMC,NAM-INDIA.NS,Medium,Monitor,Asset Management,2.1003685008524715,-2.9840343726609153,-2990.0024414062386,97209.99755859376,No urgent action; monitor with the rest of the portfolio.
-Vardhman Textiles,VTL.NS,Medium,Monitor,Textiles,1.200003782413153,-2.6135631192030884,-1490.5020141601562,55538.99932861328,No urgent action; monitor with the rest of the portfolio.
-Inox Wind,INOXWIND.NS,Medium,Monitor,Renewables,1.0151359576598942,2.502591390602782,1147.0827484130928,46982.88130187988,No urgent action; monitor with the rest of the portfolio.
+Neuland Laboratories,NEULANDLAB.NS,High,Anchor exposure,Pharma,20.350896641193533,5.016501650165006,45600.0,954600.0,Large exposure; confirm that the thesis and risk limit are still appropriate.
+Viyash Scientific,VIYASH.NS,High,Positive momentum,Pharma,4.841279115568228,5.623254110646814,12089.996337890654,227089.99633789065,Strong daily move; watch whether it follows through or simply retraces.
+Laurus Labs,LAURUSLABS.NS,Medium,Core exposure,Pharma,9.213865412628387,0.7447569520323327,3195.00732421875,432195.00732421875,Meaningful exposure; keep the thesis and technical structure under review.
+BSE,BSE.NS,Medium,Core exposure,Market Infrastructure,8.273579829718688,0.6113114143933229,2358.017578125,388089.0087890625,Meaningful exposure; keep the thesis and technical structure under review.
+PTC Industries,PTCIL.NS,Medium,Core exposure,Industrials,5.632418701658634,-3.01027900146843,-8200.0,264200.0,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Pearl Global Industries,PGIL.NS,Medium,Core exposure,Textiles / Apparel,5.1511688889417115,2.5307416592540655,5963.99658203125,241626.00341796875,Meaningful exposure; keep the thesis and technical structure under review.
+Inox Wind,INOXWIND.NS,Medium,Monitor,Renewables,1.027890416490158,2.6230815194471457,1232.3992767333984,48215.28057861328,No urgent action; monitor with the rest of the portfolio.
+Ganges Securities,GANGESSECU.NS,Medium,Monitor,Financials,0.1921503235960551,-2.9780861036986073,-276.66002655029297,9013.199867248535,No urgent action; monitor with the rest of the portfolio.
