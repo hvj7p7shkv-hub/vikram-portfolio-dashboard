@@ -1,10 +1,10 @@
 Display Name,Yahoo Ticker,Coordination Priority,Portfolio Bucket,Theme,Weight %,Day Change %,Day P&L,Current Value,Suggested Discussion
-Neuland Laboratories,NEULANDLAB.NS,High,Anchor exposure,Pharma,20.210630119596072,-1.2460401267159416,-11800.0,935200.0,Large exposure; confirm that the thesis and risk limit are still appropriate.
-Laurus Labs,LAURUSLABS.NS,Medium,Core exposure,Pharma,9.206296440277937,-2.6063100137174167,-11400.0,426000.0,Meaningful exposure; keep the thesis and technical structure under review.
-BSE,BSE.NS,Medium,Core exposure,Market Infrastructure,8.212729588536673,-0.6704304869442512,-2565.0,380025.0,Meaningful exposure; keep the thesis and technical structure under review.
-PTC Industries,PTCIL.NS,Medium,Core exposure,Industrials,5.381145102415977,-2.2187315923816953,-5650.0,249000.0,Meaningful exposure; keep the thesis and technical structure under review.
-Pearl Global Industries,PGIL.NS,Medium,Core exposure,Textiles / Apparel,5.1537107543628045,-1.5204906920413763,-3681.98974609375,238476.00341796875,Meaningful exposure; keep the thesis and technical structure under review.
-Strides Pharma Science,STAR.NS,Medium,Monitor,Pharma,4.27314798142905,2.668883314942594,5140.002441406227,197730.00488281247,No urgent action; monitor with the rest of the portfolio.
-OneSource Specialty Pharma,ONESOURCE.NS,Medium,Monitor,Pharma,2.9589813700709757,3.3124500661241063,4389.990234375,136919.9951171875,No urgent action; monitor with the rest of the portfolio.
-Ramco Industries,RAMCOIND.NS,Medium,Monitor,Building Materials,2.563130072269662,2.5614132334082607,2962.0401611328125,118602.8950805664,No urgent action; monitor with the rest of the portfolio.
-Network18 Media & Investments,NETWORK18.NS,Medium,Monitor,Media,0.2977028727206271,-2.827871085430722,-400.89031028747974,13775.509468078613,No urgent action; monitor with the rest of the portfolio.
+Neuland Laboratories,NEULANDLAB.NS,High,Anchor exposure,Pharma,20.12816454704617,-0.38494439692045024,-3600.0,931600.0,Large exposure; confirm that the thesis and risk limit are still appropriate.
+Inox Wind,INOXWIND.NS,High,Event watch,Renewables,1.0138839089037017,-8.163267905969063,-4171.201446533203,46926.0,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Laurus Labs,LAURUSLABS.NS,Medium,Core exposure,Pharma,9.30689928299677,1.1161954637984195,4754.99267578125,430754.99267578125,Meaningful exposure; keep the thesis and technical structure under review.
+BSE,BSE.NS,Medium,Core exposure,Market Infrastructure,8.230660949829112,0.2415676805802347,918.017578125,380943.017578125,Meaningful exposure; keep the thesis and technical structure under review.
+Pearl Global Industries,PGIL.NS,Medium,Core exposure,Textiles / Apparel,5.374842261172096,4.314899550696127,10290.0,248766.00341796875,Strong daily move; watch whether it follows through or simply retraces.
+PTC Industries,PTCIL.NS,Medium,Core exposure,Industrials,5.331284458977717,-0.9036144578313254,-2250.0,246750.0,Meaningful exposure; keep the thesis and technical structure under review.
+Ingersoll-Rand India,INGERRAND.NS,Medium,Positive momentum,Industrials,3.6569477672275688,4.078113948862816,6631.9921875,169255.99609375,Strong daily move; watch whether it follows through or simply retraces.
+Ashok Leyland,ASHOKLEY.NS,Medium,Event watch,Auto,1.7403645923836075,-3.3477279343509525,-2789.996337890625,80550.0,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Ganges Securities,GANGESSECU.NS,Medium,Monitor,Financials,0.1992130918044689,2.6142569805858162,234.90039825439453,9220.260292053223,No urgent action; monitor with the rest of the portfolio.
