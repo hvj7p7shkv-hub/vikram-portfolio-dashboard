@@ -1,10 +1,16 @@
 Display Name,Yahoo Ticker,Coordination Priority,Portfolio Bucket,Theme,Weight %,Day Change %,Day P&L,Current Value,Suggested Discussion
-Neuland Laboratories,NEULANDLAB.NS,High,Anchor exposure,Pharma,20.12816454704617,-0.38494439692045024,-3600.0,931600.0,Large exposure; confirm that the thesis and risk limit are still appropriate.
-Inox Wind,INOXWIND.NS,High,Event watch,Renewables,1.0138839089037017,-8.163267905969063,-4171.201446533203,46926.0,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
-Laurus Labs,LAURUSLABS.NS,Medium,Core exposure,Pharma,9.30689928299677,1.1161954637984195,4754.99267578125,430754.99267578125,Meaningful exposure; keep the thesis and technical structure under review.
-BSE,BSE.NS,Medium,Core exposure,Market Infrastructure,8.230660949829112,0.2415676805802347,918.017578125,380943.017578125,Meaningful exposure; keep the thesis and technical structure under review.
-Pearl Global Industries,PGIL.NS,Medium,Core exposure,Textiles / Apparel,5.374842261172096,4.314899550696127,10290.0,248766.00341796875,Strong daily move; watch whether it follows through or simply retraces.
-PTC Industries,PTCIL.NS,Medium,Core exposure,Industrials,5.331284458977717,-0.9036144578313254,-2250.0,246750.0,Meaningful exposure; keep the thesis and technical structure under review.
-Ingersoll-Rand India,INGERRAND.NS,Medium,Positive momentum,Industrials,3.6569477672275688,4.078113948862816,6631.9921875,169255.99609375,Strong daily move; watch whether it follows through or simply retraces.
-Ashok Leyland,ASHOKLEY.NS,Medium,Event watch,Auto,1.7403645923836075,-3.3477279343509525,-2789.996337890625,80550.0,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
-Ganges Securities,GANGESSECU.NS,Medium,Monitor,Financials,0.1992130918044689,2.6142569805858162,234.90039825439453,9220.260292053223,No urgent action; monitor with the rest of the portfolio.
+Neuland Laboratories,NEULANDLAB.NS,High,Anchor exposure,Pharma,20.609357499179072,0.4293688278230956,4000.0,935600.0,Large exposure; confirm that the thesis and risk limit are still appropriate.
+Laurus Labs,LAURUSLABS.NS,High,Core exposure,Pharma,8.694325041776322,-8.371344723728825,-36059.9853515625,394695.00732421875,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+BSE,BSE.NS,High,Core exposure,Market Infrastructure,7.8626593263755655,-6.300946984335365,-24003.017578125,356940.0,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Inox Wind,INOXWIND.NS,High,Event watch,Renewables,0.9702011250055271,-6.141415990964328,-2881.920867919922,44044.07913208008,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Network18 Media & Investments,NETWORK18.NS,High,Event watch,Media,0.28168934444443855,-5.4553282659145275,-737.8702659606913,12787.810132980348,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+PTC Industries,PTCIL.NS,Medium,Core exposure,Industrials,5.662286602355687,4.174265450861192,10300.0,257050.0,Strong daily move; watch whether it follows through or simply retraces.
+Pearl Global Industries,PGIL.NS,Medium,Core exposure,Textiles / Apparel,5.23741149914931,-4.423432635826319,-11003.99658203125,237762.0068359375,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Fredun Pharmaceuticals,FREDUN.NS,Medium,Monitor,Pharma,4.324528713380542,-2.781081974695432,-5616.005859375,196320.0,No urgent action; monitor with the rest of the portfolio.
+Voltas,VOLTAS.NS,Medium,Event watch,Consumer Durables,3.6669943285974593,-3.217921332083429,-5534.9853515625,166470.00732421875,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+AstraZeneca Pharma India,ASTRAZEN.NS,Medium,Event watch,Pharma,3.5005068607412837,-3.3293792012653256,-5473.0,158912.0,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+OneSource Specialty Pharma,ONESOURCE.NS,Medium,Event watch,Pharma,2.9028444120066768,-3.174133076552166,-4319.9951171875,131780.0048828125,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Ramco Industries,RAMCOIND.NS,Medium,Monitor,Building Materials,2.5175929956822984,-2.8101377767263624,-3304.5926208496094,114290.8024597168,No urgent action; monitor with the rest of the portfolio.
+Tata Motors,TMCV.NS,Medium,Monitor,Auto,0.841908581419978,-2.661398663413206,-1044.9981689453068,38220.00122070313,No urgent action; monitor with the rest of the portfolio.
+Ganges Securities,GANGESSECU.NS,Medium,Event watch,Financials,0.19528445892838248,-3.849784583713889,-354.9601593017578,8865.300132751465,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Easy Trip Planners,EASEMYTRIP.NS,Medium,Event watch,Travel,0.17941771218904182,-4.569424011725665,-390.0003433227539,8144.999742507935,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
