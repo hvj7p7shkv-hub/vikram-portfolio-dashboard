@@ -1,10 +1,8 @@
 Display Name,Yahoo Ticker,Coordination Priority,Portfolio Bucket,Theme,Weight %,Day Change %,Day P&L,Current Value,Suggested Discussion
-Neuland Laboratories,NEULANDLAB.NS,High,Anchor exposure,Pharma,20.171200910069548,-1.4536126549807626,-13600.0,922000.0,Large exposure; confirm that the thesis and risk limit are still appropriate.
-Laurus Labs,LAURUSLABS.NS,Medium,Core exposure,Pharma,8.817790159222918,2.1168224884380527,8354.99267578125,403050.0,Meaningful exposure; keep the thesis and technical structure under review.
-BSE,BSE.NS,Medium,Core exposure,Market Infrastructure,8.171108266612624,4.636911304683555,16550.9912109375,373490.9912109375,Strong daily move; watch whether it follows through or simply retraces.
-PTC Industries,PTCIL.NS,Medium,Core exposure,Industrials,5.615994873768821,-0.13616028010114967,-350.0,256700.0,Meaningful exposure; keep the thesis and technical structure under review.
-Pearl Global Industries,PGIL.NS,Medium,Core exposure,Textiles / Apparel,5.103051223571397,-1.8960179188834414,-4508.01025390625,233253.99658203125,Meaningful exposure; keep the thesis and technical structure under review.
-Fredun Pharmaceuticals,FREDUN.NS,Medium,Monitor,Pharma,4.439939348484299,3.3740801449801294,6623.994140625,202943.994140625,No urgent action; monitor with the rest of the portfolio.
-Voltas,VOLTAS.NS,Medium,Event watch,Consumer Durables,3.5258034843123127,-3.1897659809478784,-5310.003662109375,161160.00366210938,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
-OneSource Specialty Pharma,ONESOURCE.NS,Medium,Positive momentum,Pharma,3.0151787537240704,4.583388989662085,6039.990234375,137819.9951171875,Strong daily move; watch whether it follows through or simply retraces.
-Magadh Sugar & Energy,MAGADSUGAR.NS,Medium,Monitor,Sugar / Energy,1.295111367327507,3.113719954207994,1787.5960083007812,59197.89733886719,No urgent action; monitor with the rest of the portfolio.
+Neuland Laboratories,NEULANDLAB.NS,High,Anchor exposure,Pharma,20.297695721566335,1.1062906724511823,10200.0,932200.0,Large exposure; confirm that the thesis and risk limit are still appropriate.
+Laurus Labs,LAURUSLABS.NS,Medium,Core exposure,Pharma,8.824663498375333,0.5545181370952834,2234.9853515625,405284.9853515625,Meaningful exposure; keep the thesis and technical structure under review.
+BSE,BSE.NS,Medium,Core exposure,Market Infrastructure,8.171771298330665,0.484351385075521,1809.0087890625,375300.0,Meaningful exposure; keep the thesis and technical structure under review.
+PTC Industries,PTCIL.NS,Medium,Core exposure,Industrials,5.489218077029472,-1.7919750681729685,-4600.0,252100.0,Meaningful exposure; keep the thesis and technical structure under review.
+Pearl Global Industries,PGIL.NS,Medium,Core exposure,Textiles / Apparel,5.204153100478811,2.4668372959721907,5753.99658203125,239007.9931640625,Meaningful exposure; keep the thesis and technical structure under review.
+Eicher Motors,EICHERMOT.NS,Medium,Positive momentum,Auto,2.889188205636813,4.248423781745325,5407.5,132690.0,Strong daily move; watch whether it follows through or simply retraces.
+Tata Motors,TMCV.NS,Medium,Monitor,Auto,0.872483042631006,3.140286282376148,1220.0012207031307,40070.00122070313,No urgent action; monitor with the rest of the portfolio.
